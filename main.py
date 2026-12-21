@@ -12,8 +12,8 @@ Weigh (0.01 g scale) into a clean glass bottle:
 - Cacao absolute: 0.50 g
 - Bitter almond oil: 0.15 g (potent - never exceed)
 
-Mix: alcohol first, then vanilla, tonka, cacao; swirl till dissolved. Add tuberose, jasmine, coffee; almond last. Cap, shake 30 s.
-Macerate: cool dark cupboard 4 weeks, shake gently every few days; coffee softens, florals bloom by week 3. Cure 1 extra week after any tweak, then decant to spray bottle.
+Mix: alcohol first, then vanilla, tonka, cacao; swirl until fully dissolved. Add tuberose, jasmine, coffee; almond last. Cap, shake 30 s.
+Macerate: cool dark cupboard 4 weeks, shake gently every 2-3 days; coffee softens, florals bloom by week 3. Cure 1 extra week after any tweak, then decant to spray bottle.
 Safety: patch-test inside elbow, wait 24 h; stop if redness/itching. Avoid broken skin, eyes, flames; not for children. Label date + ingredients."""
 
 os.makedirs("/output", exist_ok=True)
